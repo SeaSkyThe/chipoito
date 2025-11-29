@@ -1,0 +1,93 @@
+body {
+    margin: 0;
+    padding: 20px;
+    background: #1a1a1a;
+    color: #fff;
+    font-family: monospace;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+h1 {
+    margin-bottom: 20px;
+}
+#canvas {
+    border: 2px solid #00ff00;
+    image-rendering: pixelated;
+    image-rendering: crisp-edges;
+    background: #000;
+    padding: 40px;
+}
+#controls {
+    margin-top: 20px;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+input[type="file"] {
+    color: #fff;
+}
+button {
+    background: #00ff00;
+    color: #000;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-family: monospace;
+    font-weight: bold;
+}
+button:hover {
+    background: #00cc00;
+}
+#keyboard-map {
+    margin-top: 20px;
+    padding: 15px;
+    border: 1px solid #333;
+    background: #222;
+    border-radius: 5px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+
+#keyboard-title {
+    font-size: 18px;
+    font-weight: bold;
+    color: #00ff00;
+}
+
+#keyboard-content {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+#keyboard-qwerty, #keyboard-chip {
+    display: flex;
+    flex-direction: column;
+    gap: 0px;
+}
+
+#keyboard-arrow {
+    font-size: 32px;
+    color: #00ff00;
+    font-weight: bold;
+}
+.key-row {
+    display: flex;
+    gap: 5px;
+    margin: 5px 0;
+    font-size: 14px;
+}
+.key {
+    width: 40px;
+    height: 40px;
+    border: 1px solid #555;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #333;
+}
+
