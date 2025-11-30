@@ -8,6 +8,10 @@ The test ROMs used: https://github.com/Timendus/chip8-test-suite?tab=readme-ov-f
 
 And other ROMs I played with: https://github.com/kripod/chip8-roms
 
+
+<img width="1571" height="1031" alt="image" src="https://github.com/user-attachments/assets/5f7ccae8-996c-4121-bf24-17a041ec7f36" />
+
+
 ## Dependencies
 
 To build this project, you need the Rust toolchain and Cargo installed.
